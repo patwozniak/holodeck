@@ -1,0 +1,722 @@
+2026-01-21 12:12:07,700 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BServer - Starting server
+2026-01-21 12:12:08,477 (main)[TRACE] org.holodeckb2b.msgproc.AS4.HeaderValidation - Retrieve the factory class for the header validators from configuration
+2026-01-21 12:12:08,493 (main)[TRACE] org.holodeckb2b.msgproc.AS4.HeaderValidation - Retrieve the factory class for the header validators from configuration
+2026-01-21 12:12:08,532 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Starting Holodeck B2B Core...
+2026-01-21 12:12:08,533 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialize the P-Mode manager
+2026-01-21 12:12:08,534 (main)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Load P-Mode storage component
+2026-01-21 12:12:08,537 (main)[DEBUG] org.holodeckb2b.core.pmode.PModeManager - Load installed P-Mode validators
+2026-01-21 12:12:08,546 (main)[INFO ] org.holodeckb2b.core.pmode.PModeManager - Initialized P-Mode manager:
+	P-Mode storage implentation : org.holodeckb2b.common.pmode.InMemoryPModeSet
+	Accept/reject non validable : Reject
+	Registered validators:
+		org.holodeckb2b.core.pmode.TLSConfigurationValidator
+		HB2B Default Security Provider Validator
+		HB2B Default ebMS3/AS4
+
+2026-01-21 12:12:08,546 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the event processor
+2026-01-21 12:12:08,559 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialising event processor : HB2B Sync Event Processor
+2026-01-21 12:12:08,559 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded event processor : HB2B Sync Event Processor
+2026-01-21 12:12:08,559 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the Metadata Storage provider
+2026-01-21 12:12:08,563 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Using Metadata Storage Provider: HB2B Default Metadata Storage Provider/8.1.0
+2026-01-21 12:12:12,123 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded Metadata Storage Provider : HB2B Default Metadata Storage Provider/8.1.0
+2026-01-21 12:12:12,124 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the Payload Storage provider
+2026-01-21 12:12:12,129 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Using Payload Storage Provider: HB2B Default Payload Storage Provider/8.1.0
+2026-01-21 12:12:12,139 (main)[INFO ] org.holodeckb2b.storage.payloads.DefaultPayloadStorageProvider - Base directory for storing payloads = /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/temp/pldata
+2026-01-21 12:12:12,139 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded Payload Storage Provider : HB2B Default Payload Storage Provider/8.1.0
+2026-01-21 12:12:12,142 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the certificate manager
+2026-01-21 12:12:12,150 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Using certificate manager: HB2B Default CertManager/8.1.0
+2026-01-21 12:12:12,150 (main)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Reading configuration file at /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/conf/certmanager_config.xml
+2026-01-21 12:12:12,331 (main)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Check availability of configured keystores
+2026-01-21 12:12:12,338 (main)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Check that BC Provider is available
+2026-01-21 12:12:12,364 (main)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Adding BouncyCastle JCE provider
+2026-01-21 12:12:12,554 (main)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Completed initialisation of the Default Certificate Manager:
+	Revocation check    : false
+	Direct trust        : false
+	Trust default CA for: [TLS]
+	Key stores: 
+		Private keys  :/Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/repository/certs/privatekeys.jks
+		Partner certs :/Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/repository/certs/partnerkeys.jks
+		Trust anchors :/Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/repository/certs/trustedcerts.jks
+
+2026-01-21 12:12:12,554 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded Certficate Manager : HB2B Default CertManager/8.1.0
+2026-01-21 12:12:12,554 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialise the Delivery Manager
+2026-01-21 12:12:12,556 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialised the Delivery Manager
+2026-01-21 12:12:12,556 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Create list of managed worker pools
+2026-01-21 12:12:12,556 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Make Core available to outside world
+2026-01-21 12:12:12,556 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialize Core worker pool
+2026-01-21 12:12:12,641 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Creating new worker pool: hb2b-core
+2026-01-21 12:12:12,645 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Starting new worker pool
+2026-01-21 12:12:12,705 (main)[INFO ] org.holodeckb2b.backend.file.SubmitOperation - Configured submitter:
+	Watched directory = /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/data/msg_out
+	Remove payloads = true
+2026-01-21 12:12:12,708 (main)[WARN ] org.holodeckb2b.ui.api.RMIServer - Invalid or no value provided for the "port" parameter (null). Using default port 1701
+2026-01-21 12:12:12,710 (main)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-core - Pool STARTED
+2026-01-21 12:12:12,711 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Added new worker pool: hb2b-core
+2026-01-21 12:12:12,711 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Holodeck B2B Core 8.1.0 STARTED.
+2026-01-21 12:12:12,711 (main)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Starting Holodeck B2B ebMS3/AS4 module...
+2026-01-21 12:12:12,711 (main)[TRACE] org.holodeckb2b.ebms3.module.EbMS3Module - Load the ebMS3 Security Provider
+2026-01-21 12:12:12,718 (main)[DEBUG] org.holodeckb2b.ebms3.module.EbMS3Module - Using security provider: HB2B Default Security/8.1.0
+2026-01-21 12:12:12,718 (main)[DEBUG] org.holodeckb2b.ebms3.security.DefaultProvider - Check that BouncyCaste JCE Provider is available
+2026-01-21 12:12:12,718 (main)[TRACE] org.holodeckb2b.ebms3.security.DefaultProvider - BouncyCaste JCE Provider is already installed
+2026-01-21 12:12:12,718 (main)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Succesfully loaded HB2B Default Security/8.1.0 as security provider
+2026-01-21 12:12:12,718 (main)[TRACE] org.holodeckb2b.ebms3.module.EbMS3Module - Check availability of pull configuration file: /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/conf/pulling_configuration.xml
+2026-01-21 12:12:12,735 (main)[TRACE] org.holodeckb2b.ebms3.module.EbMS3Module - Create the pull worker pool
+2026-01-21 12:12:12,737 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Creating new worker pool: hb2b-ebms3-pullers
+2026-01-21 12:12:12,739 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Starting new worker pool
+2026-01-21 12:12:12,790 (main)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-ebms3-pullers - Pool STARTED
+2026-01-21 12:12:12,790 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Added new worker pool: hb2b-ebms3-pullers
+2026-01-21 12:12:12,791 (main)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Holodeck B2B ebMS3/AS4 module 8.1.0 STARTED.
+2026-01-21 12:12:12,794 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - HTTP compression is disabled by default
+2026-01-21 12:12:12,794 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - HTTP chunked transfer encoding is enabled by default
+2026-01-21 12:12:12,794 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Check that BC Providers are available
+2026-01-21 12:12:12,794 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Adding BouncyCastle JSSE provider
+2026-01-21 12:12:12,831 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Creating default SSLContext
+2026-01-21 12:12:12,832 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Construct KeyManager for default SSLContext
+2026-01-21 12:12:12,892 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Request to add P-Mode
+2026-01-21 12:12:12,894 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Getting validator for P-Mode (ex-pm-2way-push-init) based on MEPBinding: http://docs.oasis-open.org/ebxml-msg/ebms/v3.0/ns/core/200704/pushAndPush
+2026-01-21 12:12:12,897 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Using validator (org.holodeckb2b.core.pmode.TLSConfigurationValidator) for validation of P-Mode (id=ex-pm-2way-push-init)
+2026-01-21 12:12:12,900 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Using validator (HB2B Default Security Provider Validator) for validation of P-Mode (id=ex-pm-2way-push-init)
+2026-01-21 12:12:12,906 (hb2b-core-1)[DEBUG] org.holodeckb2b.core.pmode.PModeManager - Validator (HB2B Default Security Provider Validator) found 1 errors in the new P-Mode
+2026-01-21 12:12:12,906 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Using validator (HB2B Default ebMS3/AS4) for validation of P-Mode (id=ex-pm-2way-push-init)
+2026-01-21 12:12:12,906 (hb2b-core-1)[WARN ] org.holodeckb2b.core.pmode.PModeManager - Found 1 errors in new P-Mode (ex-pm-2way-push-init)!
+2026-01-21 12:12:12,907 (hb2b-core-1)[ERROR] org.holodeckb2b.core.pmode.PModeManager - Could not deploy new P-Mode [ex-pm-2way-push-init] due to exception : Invalid P-Mode. Found 1 errors: {PMode.Initiator.Signature:The private key specified for signing is not available}
+2026-01-21 12:12:12,908 (hb2b-core-1)[ERROR] org.holodeckb2b.common.pmode.PModeWatcher - There was a problem adding P-Mode from file /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/repository/pmodes/ex-pm-2way-push-init.xml to the P-Mode set!
+	Error message: Invalid P-Mode. Found 1 errors: {PMode.Initiator.Signature:The private key specified for signing is not available}
+2026-01-21 12:12:13,136 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Created default SSLContext
+2026-01-21 12:12:13,136 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Setup ConnectionManager
+2026-01-21 12:12:13,254 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Maximum number of connections set to : 10
+2026-01-21 12:12:13,347 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BServer - Server started successfully
+2026-01-21 12:12:22,713 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Creating the API implementation
+2026-01-21 12:12:22,726 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Creating RMI stub for UI access
+2026-01-21 12:12:27,823 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Creating the RMI registry on port 1701
+2026-01-21 12:12:27,829 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Binding stub in RMI registry
+2026-01-21 12:12:27,829 (hb2b-core-5)[INFO ] org.holodeckb2b.ui.api.RMIServer - Registered the RMI service for the local UI
+2026-01-21 12:21:18,134 (hb2b-core-6)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Start submission of new User Message
+2026-01-21 12:21:18,136 (hb2b-core-6)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Get the P-Mode for the message
+2026-01-21 12:21:18,146 (hb2b-core-6)[ERROR] org.holodeckb2b.common.events.SyncEventProcessor - The P-Mode for the message unit [null] is not available!
+2026-01-21 12:21:18,153 (hb2b-core-6)[ERROR] org.holodeckb2b.backend.file.SubmitOperation - An error occured when processing message meta data from ex-mmd-push.mmd. Details: Specified P-Mode (ex-pm-push) does not exist or does not support sending
+2026-01-21 12:23:08,256 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Start submission of new User Message
+2026-01-21 12:23:08,257 (hb2b-core-4)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Get the P-Mode for the message
+2026-01-21 12:23:08,258 (hb2b-core-4)[ERROR] org.holodeckb2b.common.events.SyncEventProcessor - The P-Mode for the message unit [null] is not available!
+2026-01-21 12:23:08,258 (hb2b-core-4)[ERROR] org.holodeckb2b.backend.file.SubmitOperation - An error occured when processing message meta data from ex-mmd-2w-push-req.mmd. Details: Specified P-Mode (ex-pm-2way-push-init) does not exist or does not support sending
+2026-01-21 12:24:38,326 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Start submission of new User Message
+2026-01-21 12:24:38,327 (hb2b-core-5)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Get the P-Mode for the message
+2026-01-21 12:24:38,327 (hb2b-core-5)[ERROR] org.holodeckb2b.common.events.SyncEventProcessor - The P-Mode for the message unit [null] is not available!
+2026-01-21 12:24:38,327 (hb2b-core-5)[ERROR] org.holodeckb2b.backend.file.SubmitOperation - An error occured when processing message meta data from ex-mmd-push.mmd. Details: Specified P-Mode (ex-pm-push) does not exist or does not support sending
+2026-01-21 12:24:58,389 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Start submission of new User Message
+2026-01-21 12:24:58,391 (hb2b-core-4)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Get the P-Mode for the message
+2026-01-21 12:24:58,392 (hb2b-core-4)[ERROR] org.holodeckb2b.common.events.SyncEventProcessor - The P-Mode for the message unit [null] is not available!
+2026-01-21 12:24:58,392 (hb2b-core-4)[ERROR] org.holodeckb2b.backend.file.SubmitOperation - An error occured when processing message meta data from ex-mmd-push.mmd. Details: Specified P-Mode (ex-pm-push) does not exist or does not support sending
+2026-01-21 12:28:14,437 (Thread-3)[INFO ] org.holodeckb2b.core.HolodeckB2BServer - Shutting down server
+2026-01-21 12:28:14,467 (Thread-3)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Holodeck B2B Core...
+2026-01-21 12:28:14,468 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Stopping worker pools
+2026-01-21 12:28:14,467 (Thread-2)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Holodeck B2B Core...
+2026-01-21 12:28:14,468 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Stopping worker pools
+2026-01-21 12:28:14,479 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Stopping worker pool: hb2b-ebms3-pullers
+2026-01-21 12:28:14,479 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Stopping worker pool: hb2b-ebms3-pullers
+2026-01-21 12:28:14,505 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Stopping worker pool: hb2b-core
+2026-01-21 12:28:14,505 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Stopping worker pool: hb2b-core
+2026-01-21 12:28:14,508 (Thread-2)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Worker pools stopped
+2026-01-21 12:28:14,510 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Certificate Manager
+2026-01-21 12:28:14,510 (Thread-3)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Worker pools stopped
+2026-01-21 12:28:14,510 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Certificate Manager
+2026-01-21 12:28:14,510 (Thread-2)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Certificate Manager shut down
+2026-01-21 12:28:14,510 (Thread-3)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Certificate Manager shut down
+2026-01-21 12:28:14,510 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Delivery Manager
+2026-01-21 12:28:14,510 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Delivery Manager
+2026-01-21 12:28:14,510 (Thread-3)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Delivery Manager shut down
+2026-01-21 12:28:14,510 (Thread-2)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Delivery Manager shut down
+2026-01-21 12:28:14,510 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Metadata Storage Provider
+2026-01-21 12:28:14,510 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Metadata Storage Provider
+2026-01-21 12:28:14,514 (Thread-3)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Metadata Storage Provider shut down
+2026-01-21 12:28:14,514 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Payload Storage Provider
+2026-01-21 12:28:14,514 (Thread-3)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Payload Storage Provider shut down
+2026-01-21 12:28:14,514 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Event Processor
+2026-01-21 12:28:14,514 (Thread-3)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Event processor shut down
+2026-01-21 12:28:14,514 (Thread-3)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down P-Mode Manager
+2026-01-21 12:28:14,515 (Thread-3)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - P-Mode Manager shut down
+2026-01-21 12:28:14,515 (Thread-3)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Holodeck B2B Core STOPPED.
+2026-01-21 12:28:14,517 (Thread-3)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Holodeck B2B ebMS3/AS4 module STOPPED.
+2026-01-21 12:28:14,531 (Thread-4)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-ebms3-pullers - Worker pool STOPPED
+2026-01-21 12:28:14,539 (Thread-6)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-core - Worker pool STOPPED
+2026-01-21 12:28:14,539 (Thread-7)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-core - Worker pool STOPPED
+2026-01-21 12:28:14,535 (Thread-5)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-ebms3-pullers - Worker pool STOPPED
+2026-01-21 12:28:14,550 (Thread-2)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Metadata Storage Provider shut down
+2026-01-21 12:28:14,550 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Payload Storage Provider
+2026-01-21 12:28:14,550 (Thread-2)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Payload Storage Provider shut down
+2026-01-21 12:28:14,550 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down Event Processor
+2026-01-21 12:28:14,550 (Thread-2)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Event processor shut down
+2026-01-21 12:28:14,550 (Thread-2)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Shutting down P-Mode Manager
+2026-01-21 12:28:14,550 (Thread-2)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - P-Mode Manager shut down
+2026-01-21 12:28:14,551 (Thread-2)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Holodeck B2B Core STOPPED.
+2026-01-21 12:28:14,551 (Thread-2)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Holodeck B2B ebMS3/AS4 module STOPPED.
+2026-01-21 12:28:14,563 (Thread-3)[INFO ] org.holodeckb2b.core.HolodeckB2BServer - Server STOPPED
+2026-01-21 12:28:27,985 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BServer - Starting server
+2026-01-21 12:28:28,746 (main)[TRACE] org.holodeckb2b.msgproc.AS4.HeaderValidation - Retrieve the factory class for the header validators from configuration
+2026-01-21 12:28:28,764 (main)[TRACE] org.holodeckb2b.msgproc.AS4.HeaderValidation - Retrieve the factory class for the header validators from configuration
+2026-01-21 12:28:28,804 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Starting Holodeck B2B Core...
+2026-01-21 12:28:28,805 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialize the P-Mode manager
+2026-01-21 12:28:28,807 (main)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Load P-Mode storage component
+2026-01-21 12:28:28,808 (main)[DEBUG] org.holodeckb2b.core.pmode.PModeManager - Load installed P-Mode validators
+2026-01-21 12:28:28,815 (main)[INFO ] org.holodeckb2b.core.pmode.PModeManager - Initialized P-Mode manager:
+	P-Mode storage implentation : org.holodeckb2b.common.pmode.InMemoryPModeSet
+	Accept/reject non validable : Reject
+	Registered validators:
+		org.holodeckb2b.core.pmode.TLSConfigurationValidator
+		HB2B Default Security Provider Validator
+		HB2B Default ebMS3/AS4
+
+2026-01-21 12:28:28,815 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the event processor
+2026-01-21 12:28:28,833 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialising event processor : HB2B Sync Event Processor
+2026-01-21 12:28:28,833 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded event processor : HB2B Sync Event Processor
+2026-01-21 12:28:28,833 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the Metadata Storage provider
+2026-01-21 12:28:28,838 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Using Metadata Storage Provider: HB2B Default Metadata Storage Provider/8.1.0
+2026-01-21 12:28:32,714 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded Metadata Storage Provider : HB2B Default Metadata Storage Provider/8.1.0
+2026-01-21 12:28:32,714 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the Payload Storage provider
+2026-01-21 12:28:32,719 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Using Payload Storage Provider: HB2B Default Payload Storage Provider/8.1.0
+2026-01-21 12:28:32,726 (main)[INFO ] org.holodeckb2b.storage.payloads.DefaultPayloadStorageProvider - Base directory for storing payloads = /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/temp/pldata
+2026-01-21 12:28:32,726 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded Payload Storage Provider : HB2B Default Payload Storage Provider/8.1.0
+2026-01-21 12:28:32,730 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Load the certificate manager
+2026-01-21 12:28:32,738 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Using certificate manager: HB2B Default CertManager/8.1.0
+2026-01-21 12:28:32,738 (main)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Reading configuration file at /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/conf/certmanager_config.xml
+2026-01-21 12:28:32,918 (main)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Check availability of configured keystores
+2026-01-21 12:28:32,940 (main)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Check that BC Provider is available
+2026-01-21 12:28:32,961 (main)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Adding BouncyCastle JCE provider
+2026-01-21 12:28:33,182 (main)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Completed initialisation of the Default Certificate Manager:
+	Revocation check    : false
+	Direct trust        : false
+	Trust default CA for: [TLS]
+	Key stores: 
+		Private keys  :/Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/repository/certs/privatekeys.jks
+		Partner certs :/Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/repository/certs/partnerkeys.jks
+		Trust anchors :/Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/repository/certs/trustedcerts.jks
+
+2026-01-21 12:28:33,183 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Loaded Certficate Manager : HB2B Default CertManager/8.1.0
+2026-01-21 12:28:33,183 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialise the Delivery Manager
+2026-01-21 12:28:33,186 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialised the Delivery Manager
+2026-01-21 12:28:33,186 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Create list of managed worker pools
+2026-01-21 12:28:33,186 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Make Core available to outside world
+2026-01-21 12:28:33,187 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Initialize Core worker pool
+2026-01-21 12:28:33,312 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Creating new worker pool: hb2b-core
+2026-01-21 12:28:33,319 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Starting new worker pool
+2026-01-21 12:28:33,374 (main)[INFO ] org.holodeckb2b.backend.file.SubmitOperation - Configured submitter:
+	Watched directory = /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/data/msg_out
+	Remove payloads = true
+2026-01-21 12:28:33,395 (main)[WARN ] org.holodeckb2b.ui.api.RMIServer - Invalid or no value provided for the "port" parameter (null). Using default port 1701
+2026-01-21 12:28:33,398 (main)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-core - Pool STARTED
+2026-01-21 12:28:33,399 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Added new worker pool: hb2b-core
+2026-01-21 12:28:33,399 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BCoreImpl - Holodeck B2B Core 8.1.0 STARTED.
+2026-01-21 12:28:33,399 (main)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Starting Holodeck B2B ebMS3/AS4 module...
+2026-01-21 12:28:33,399 (main)[TRACE] org.holodeckb2b.ebms3.module.EbMS3Module - Load the ebMS3 Security Provider
+2026-01-21 12:28:33,414 (main)[DEBUG] org.holodeckb2b.ebms3.module.EbMS3Module - Using security provider: HB2B Default Security/8.1.0
+2026-01-21 12:28:33,415 (main)[DEBUG] org.holodeckb2b.ebms3.security.DefaultProvider - Check that BouncyCaste JCE Provider is available
+2026-01-21 12:28:33,415 (main)[TRACE] org.holodeckb2b.ebms3.security.DefaultProvider - BouncyCaste JCE Provider is already installed
+2026-01-21 12:28:33,420 (main)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Succesfully loaded HB2B Default Security/8.1.0 as security provider
+2026-01-21 12:28:33,421 (main)[TRACE] org.holodeckb2b.ebms3.module.EbMS3Module - Check availability of pull configuration file: /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/conf/pulling_configuration.xml
+2026-01-21 12:28:33,489 (main)[TRACE] org.holodeckb2b.ebms3.module.EbMS3Module - Create the pull worker pool
+2026-01-21 12:28:33,491 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Creating new worker pool: hb2b-ebms3-pullers
+2026-01-21 12:28:33,493 (main)[TRACE] org.holodeckb2b.core.HolodeckB2BCoreImpl - Starting new worker pool
+2026-01-21 12:28:33,505 (main)[INFO ] org.holodeckb2b.core.workerpool.WorkerPool.hb2b-ebms3-pullers - Pool STARTED
+2026-01-21 12:28:33,505 (main)[DEBUG] org.holodeckb2b.core.HolodeckB2BCoreImpl - Added new worker pool: hb2b-ebms3-pullers
+2026-01-21 12:28:33,505 (main)[INFO ] org.holodeckb2b.ebms3.module.EbMS3Module - Holodeck B2B ebMS3/AS4 module 8.1.0 STARTED.
+2026-01-21 12:28:33,507 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - HTTP compression is disabled by default
+2026-01-21 12:28:33,508 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - HTTP chunked transfer encoding is enabled by default
+2026-01-21 12:28:33,508 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Check that BC Providers are available
+2026-01-21 12:28:33,508 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Adding BouncyCastle JSSE provider
+2026-01-21 12:28:33,527 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Creating default SSLContext
+2026-01-21 12:28:33,527 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Construct KeyManager for default SSLContext
+2026-01-21 12:28:33,696 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Request to add P-Mode
+2026-01-21 12:28:33,696 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Getting validator for P-Mode (ex-pm-2way-push-init) based on MEPBinding: http://docs.oasis-open.org/ebxml-msg/ebms/v3.0/ns/core/200704/pushAndPush
+2026-01-21 12:28:33,707 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Using validator (org.holodeckb2b.core.pmode.TLSConfigurationValidator) for validation of P-Mode (id=ex-pm-2way-push-init)
+2026-01-21 12:28:33,708 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Using validator (HB2B Default Security Provider Validator) for validation of P-Mode (id=ex-pm-2way-push-init)
+2026-01-21 12:28:33,798 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Using validator (HB2B Default ebMS3/AS4) for validation of P-Mode (id=ex-pm-2way-push-init)
+2026-01-21 12:28:33,801 (hb2b-core-1)[DEBUG] org.holodeckb2b.core.pmode.PModeManager - No errors found in new P-Mode (ex-pm-2way-push-init)
+2026-01-21 12:28:33,801 (hb2b-core-1)[TRACE] org.holodeckb2b.core.pmode.PModeManager - Adding to deployed set of P-Modes
+2026-01-21 12:28:33,802 (hb2b-core-1)[INFO ] org.holodeckb2b.core.pmode.PModeManager - Successfully deployed P-Mode [ex-pm-2way-push-init]
+2026-01-21 12:28:34,201 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Created default SSLContext
+2026-01-21 12:28:34,202 (main)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Setup ConnectionManager
+2026-01-21 12:28:34,300 (main)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Maximum number of connections set to : 10
+2026-01-21 12:28:34,394 (main)[INFO ] org.holodeckb2b.core.HolodeckB2BServer - Server started successfully
+2026-01-21 12:28:43,397 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Creating the API implementation
+2026-01-21 12:28:43,404 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Creating RMI stub for UI access
+2026-01-21 12:28:48,501 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Creating the RMI registry on port 1701
+2026-01-21 12:28:48,506 (hb2b-core-5)[TRACE] org.holodeckb2b.ui.api.RMIServer - Binding stub in RMI registry
+2026-01-21 12:28:48,507 (hb2b-core-5)[INFO ] org.holodeckb2b.ui.api.RMIServer - Registered the RMI service for the local UI
+2026-01-21 12:30:38,519 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Start submission of new User Message
+2026-01-21 12:30:38,520 (hb2b-core-5)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Get the P-Mode for the message
+2026-01-21 12:30:38,534 (hb2b-core-5)[ERROR] org.holodeckb2b.common.events.SyncEventProcessor - The P-Mode for the message unit [null] is not available!
+2026-01-21 12:30:38,537 (hb2b-core-5)[ERROR] org.holodeckb2b.backend.file.SubmitOperation - An error occured when processing message meta data from ex-mmd-push.mmd. Details: Specified P-Mode (ex-pm-push) does not exist or does not support sending
+2026-01-21 12:31:58,607 (hb2b-core-6)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Start submission of new User Message
+2026-01-21 12:31:58,608 (hb2b-core-6)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Get the P-Mode for the message
+2026-01-21 12:31:58,608 (hb2b-core-6)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Check for completeness: combined with P-Mode all info must be known
+2026-01-21 12:31:58,621 (hb2b-core-6)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Checking payload references
+2026-01-21 12:31:58,621 (hb2b-core-6)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Add message to database
+2026-01-21 12:31:58,622 (hb2b-core-6)[TRACE] org.holodeckb2b.core.storage.StorageManager - Store outgoing User Message with MessageId=null
+2026-01-21 12:31:58,921 (hb2b-core-6)[TRACE] org.holodeckb2b.core.storage.StorageManager - Check if payload data is already saved
+2026-01-21 12:31:58,921 (hb2b-core-6)[TRACE] org.holodeckb2b.core.storage.StorageManager - Store content of payload (URI=acb8fa91-2f68-41a9-a245-936eebcddd97-1121081136@192.168.100.2)
+2026-01-21 12:31:58,926 (hb2b-core-6)[DEBUG] org.holodeckb2b.core.storage.StorageManager - Saved content of payload (URI=acb8fa91-2f68-41a9-a245-936eebcddd97-1121081136@192.168.100.2)
+2026-01-21 12:31:58,926 (hb2b-core-6)[DEBUG] org.holodeckb2b.core.storage.StorageManager - Stored new User Message with MessageId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2
+2026-01-21 12:31:58,926 (hb2b-core-6)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Validate submitted message if specified
+2026-01-21 12:31:58,926 (hb2b-core-6)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - No custom validation specified for submitted message
+2026-01-21 12:31:58,926 (hb2b-core-6)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Message is to be pushed to receiver, change ProcessingState to trigger push
+2026-01-21 12:31:59,136 (hb2b-core-6)[INFO ] org.holodeckb2b.core.submission.MessageSubmitter - User Message succesfully submitted, messageId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2
+2026-01-21 12:31:59,140 (hb2b-core-6)[INFO ] org.holodeckb2b.backend.file.SubmitOperation - User message from ex-mmd-2w-push-req.mmd succesfully submitted to Holodeck B2B
+2026-01-21 12:31:59,288 (hb2b-core-5)[TRACE] org.holodeckb2b.core.axis2.Axis2Sender - Starting send operation for User Message (msgId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2)
+2026-01-21 12:31:59,288 (hb2b-core-5)[TRACE] org.holodeckb2b.core.axis2.Axis2Sender - Check PMode.MEPBinding which Service should be used
+2026-01-21 12:31:59,288 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.Axis2Sender - Using as4 Service to send User Message [msgId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2]
+2026-01-21 12:31:59,300 (hb2b-core-5)[TRACE] org.holodeckb2b.core.axis2.Axis2Sender - Create an empty IMessageProcessingContext for message with current configuration
+2026-01-21 12:31:59,301 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.Axis2Sender - Start send process for User Message [msgId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2]
+2026-01-21 12:31:59,315 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_OUT_FLOW.CatchFaults - Start processing
+2026-01-21 12:31:59,315 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_OUT_FLOW.CatchFaults - End processing
+2026-01-21 12:31:59,315 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Start processing
+2026-01-21 12:31:59,315 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Check for SOAP version
+2026-01-21 12:31:59,315 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Use P-Mode of primary message unit to get SOAP version
+2026-01-21 12:31:59,319 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Create SOAP 1.2 envelope
+2026-01-21 12:31:59,330 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Added SOAP envelope to message context
+2026-01-21 12:31:59,330 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Add empty eb3:Messaging element
+2026-01-21 12:31:59,332 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - End processing
+2026-01-21 12:31:59,332 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Start processing
+2026-01-21 12:31:59,332 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Check if MessageContext contains a User Message
+2026-01-21 12:31:59,332 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - All meta-data of User Message available, check for payloads to include
+2026-01-21 12:31:59,332 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - User message contains 1 payload(s)
+2026-01-21 12:31:59,333 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Payload mime type is image/jpeg
+2026-01-21 12:31:59,337 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Adding payload to message as attachment with Content-id = acb8fa91-2f68-41a9-a245-936eebcddd97-1121081136@192.168.100.2
+2026-01-21 12:31:59,339 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Payload added to message
+2026-01-21 12:31:59,339 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Payloads successfully added to User Message [msgId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2]
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - End processing
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - Start processing
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - Check if MessageContext contains a User Message
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - Check P-Mode configuration if AS4 compression must be used
+2026-01-21 12:31:59,339 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - AS4 Compression feature is not used
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - End processing
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Start processing
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Check if MessageContext contains a User Message
+2026-01-21 12:31:59,339 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Get the eb:Messaging header from the message
+2026-01-21 12:31:59,340 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Add eb:UserMessage element to the existing eb:Messaging header
+2026-01-21 12:31:59,344 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - eb:UserMessage element for User Message [msgId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2] succesfully added to header
+2026-01-21 12:31:59,345 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - End processing
+2026-01-21 12:31:59,345 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageErrorSignals - Start processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageErrorSignals - End processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageReceipt - Start processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageReceipt - End processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackagePullRequest - Start processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackagePullRequest - End processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureMultiHop - Start processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureMultiHop - Primary message is a non multi-hop UserMessage
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureMultiHop - End processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Start processing
+2026-01-21 12:31:59,346 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Get the primary message unit for this message
+2026-01-21 12:31:59,347 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Using P-Mode [ex-pm-2way-push-init] of primary message unit [acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2] to create security headers
+2026-01-21 12:31:59,347 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Prepared security configuration based on P-Mode [ex-pm-2way-push-init] of the primary message unit [acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2]
+2026-01-21 12:31:59,347 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Get security header creator from security provider
+2026-01-21 12:31:59,369 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Create the security headers in the message
+2026-01-21 12:31:59,369 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Converting envelope to DOM structure for processing
+2026-01-21 12:31:59,382 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Set up security engine configuration
+2026-01-21 12:31:59,382 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Setup configuration for default header
+2026-01-21 12:31:59,384 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - The message must be signed, set up signature configuration
+2026-01-21 12:31:59,386 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Add the default WSS header
+2026-01-21 12:31:59,386 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Configure WSS4J processing environment
+2026-01-21 12:31:59,484 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Performing Action: SIGN
+2026-01-21 12:31:59,855 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Added the default WSS header, prepare result info for Core
+2026-01-21 12:31:59,866 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Security header(s) successfully added
+2026-01-21 12:31:59,965 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Security header creation finished, handle results
+2026-01-21 12:31:59,969 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - End processing
+2026-01-21 12:31:59,969 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - Start processing
+2026-01-21 12:31:59,969 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - Destination URL=http://localhost:9090/holodeckb2b/as4
+2026-01-21 12:31:59,970 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - HTTP configuration done
+2026-01-21 12:31:59,970 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - End processing
+2026-01-21 12:31:59,970 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - Start processing
+2026-01-21 12:31:59,997 (hb2b-core-5)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - User Message with msg-id [acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2] is being sent
+2026-01-21 12:31:59,997 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - End processing
+2026-01-21 12:31:59,997 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.SOAPLog - Start processing
+2026-01-21 12:32:00,001 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.SOAPLog - End processing
+2026-01-21 12:32:00,002 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Get P-Mode Leg for primary MU (msgID=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2)
+2026-01-21 12:32:00,003 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Disable HTTP compression using gzip Content-Encoding
+2026-01-21 12:32:00,003 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Disable chunked transfer-encoding
+2026-01-21 12:32:00,003 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Enable SwA as message does contain attachments
+2026-01-21 12:32:00,015 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.HTTPSender - Setup request context for connection to http://localhost:9090/holodeckb2b/as4
+2026-01-21 12:32:00,018 (hb2b-core-5)[TRACE] org.holodeckb2b.core.axis2.HTTPSender - Check if a message unit is being sent
+2026-01-21 12:32:02,185 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - Check result of sent operation
+2026-01-21 12:32:02,185 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - The sent operation was successful
+2026-01-21 12:32:02,185 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - User Message is sent, check P-Mode if Receipt is expected
+2026-01-21 12:32:02,208 (hb2b-core-5)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - Processing state for message unit [acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2] changed to AWAITING_RECEIPT
+2026-01-21 12:32:02,232 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CatchFaults - Start processing
+2026-01-21 12:32:02,232 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CatchFaults - End processing
+2026-01-21 12:32:02,232 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SOAPLog - Start processing
+2026-01-21 12:32:02,243 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SOAPLog - End processing
+2026-01-21 12:32:02,243 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadUserMessage - Start processing
+2026-01-21 12:32:02,243 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadUserMessage - Check for UserMessage element
+2026-01-21 12:32:02,244 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadUserMessage - End processing
+2026-01-21 12:32:02,244 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadPullRequest - Start processing
+2026-01-21 12:32:02,244 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadPullRequest - Check for PullRequest element to determine if message contains pull request
+2026-01-21 12:32:02,245 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadPullRequest - End processing
+2026-01-21 12:32:02,246 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Start processing
+2026-01-21 12:32:02,246 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Check for Receipt elements to determine if message contains one or more receipts
+2026-01-21 12:32:02,247 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Receipt(s) found, read information from message
+2026-01-21 12:32:02,250 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Store Receipt in database
+2026-01-21 12:32:02,250 (hb2b-core-5)[TRACE] org.holodeckb2b.core.storage.StorageManager - Store received Receipt with MessageId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2
+2026-01-21 12:32:02,273 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.storage.StorageManager - Stored received Receipt with MessageId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2
+2026-01-21 12:32:02,273 (hb2b-core-5)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Receipt [msgId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2] received for message with id:acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2
+2026-01-21 12:32:02,275 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - End processing
+2026-01-21 12:32:02,275 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadErrors - Start processing
+2026-01-21 12:32:02,275 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadErrors - Check for Error elements to determine if message contains one or more errors
+2026-01-21 12:32:02,276 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadErrors - End processing
+2026-01-21 12:32:02,276 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckForMultiHop - Start processing
+2026-01-21 12:32:02,276 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckForMultiHop - End processing
+2026-01-21 12:32:02,277 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - Start processing
+2026-01-21 12:32:02,277 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - Message contains 1 Receipt Signals, finding P-Modes
+2026-01-21 12:32:02,295 (hb2b-core-5)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - Found P-Mode [ex-pm-2way-push-init] for message [799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2]
+2026-01-21 12:32:02,314 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - End processing
+2026-01-21 12:32:02,314 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - Start processing
+2026-01-21 12:32:02,314 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - Validate Receipt header meta-data using basic validation
+2026-01-21 12:32:02,315 (hb2b-core-5)[TRACE] org.holodeckb2b.core.validation.DefaultValidationExecutor - Creating validator [IReceipt-lax]
+2026-01-21 12:32:02,315 (hb2b-core-5)[TRACE] org.holodeckb2b.core.validation.DefaultValidationExecutor - Initialize the factory
+2026-01-21 12:32:02,315 (hb2b-core-5)[TRACE] org.holodeckb2b.core.validation.DefaultValidationExecutor - And create a validator
+2026-01-21 12:32:02,315 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.validation.DefaultValidationExecutor - Validating the message using validator IReceipt-lax
+2026-01-21 12:32:02,316 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.validation.DefaultValidationExecutor - Messagge successfully validated by [IReceipt-lax]
+2026-01-21 12:32:02,316 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.validation.DefaultValidationExecutor - Successfully validated message unit [799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2]
+2026-01-21 12:32:02,316 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - Header of Receipt [799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2] successfully validated
+2026-01-21 12:32:02,316 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - End processing
+2026-01-21 12:32:02,316 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Start processing
+2026-01-21 12:32:02,317 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Get P-Mode of primary message unit for settings
+2026-01-21 12:32:02,317 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - PMode to use for security processing : ex-pm-2way-push-init
+2026-01-21 12:32:02,317 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Prepared security configuration based on P-Mode [ex-pm-2way-push-init] of the primary message unit [799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2]
+2026-01-21 12:32:02,317 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Get security header processor from security provider
+2026-01-21 12:32:02,318 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Process the available security headers in the message
+2026-01-21 12:32:02,319 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Converting envelope to DOM structure for processing
+2026-01-21 12:32:02,334 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Prepare WSS4J context for processing of the security headers
+2026-01-21 12:32:02,336 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Process the default WS-Security header
+2026-01-21 12:32:02,338 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Ignored BinarySecurityToken element in the WS-Security header
+2026-01-21 12:32:02,339 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Performing VERIFY action in DEFAULT WS-Security header
+2026-01-21 12:32:02,339 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SignatureProcessor - Found signature element
+2026-01-21 12:32:02,422 (hb2b-core-5)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Validate trust of single certificate for Subject: CN=partyb.examples.holodeck-b2b.com, OU=Holodeck B2B Support, O=Chasquis, C=NL
+2026-01-21 12:32:02,424 (hb2b-core-5)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Create the set of trust anchors
+2026-01-21 12:32:02,427 (hb2b-core-5)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Include the gateway specific trusted certificates
+2026-01-21 12:32:02,443 (hb2b-core-5)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Calculate cert path to validate (i.e. find first trust anchor)
+2026-01-21 12:32:02,444 (hb2b-core-5)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Cert path to check: [CN=partyb.examples.holodeck-b2b.com, OU=Holodeck B2B Support, O=Chasquis, C=NL]
+2026-01-21 12:32:02,578 (hb2b-core-5)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Certificate path is trusted! Validated path = [CN=partyb.examples.holodeck-b2b.com, OU=Holodeck B2B Support, O=Chasquis, C=NL <{trustanchor}< CN=ca.examples.holodeck-b2b.org, OU=Holodeck B2B Support, O=Chasquis, C=NL]
+2026-01-21 12:32:02,580 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SignatureProcessor - Verify XML Signature
+2026-01-21 12:32:02,936 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Completed VERIFY action in DEFAULT WS-Security header
+2026-01-21 12:32:02,937 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Converting WSS4J results of processing the DEFAULT header to Holodeck B2B format
+2026-01-21 12:32:02,938 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Converting signature verification result
+2026-01-21 12:32:02,978 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Succesfully processed the default WS-Security header
+2026-01-21 12:32:02,978 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Process the ebms WS-Security header
+2026-01-21 12:32:02,978 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Message does not contain WS-Security header targeted to EBMS role.
+2026-01-21 12:32:02,979 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Succesfully processed the ebms WS-Security header
+2026-01-21 12:32:02,999 (hb2b-core-5)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Mark security headers as processed
+2026-01-21 12:32:03,014 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Security header processing finished, handle results
+2026-01-21 12:32:03,015 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Processing of the security headers completed
+2026-01-21 12:32:03,015 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - End processing
+2026-01-21 12:32:03,015 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckSignatureCompleteness - Start processing
+2026-01-21 12:32:03,015 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckSignatureCompleteness - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,015 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckSignatureCompleteness - End processing
+2026-01-21 12:32:03,015 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - Start processing
+2026-01-21 12:32:03,015 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - Get P-Mode for message unit [799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2] and check if authorization is used
+2026-01-21 12:32:03,015 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - Check security configuration for received message
+2026-01-21 12:32:03,016 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - No authorization of message unit [799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2] required
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - End processing
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AS4DeCompression - Start processing
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AS4DeCompression - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AS4DeCompression - End processing
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SavePayloads - Start processing
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SavePayloads - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SavePayloads - End processing
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizePullRequest - Start processing
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizePullRequest - End processing
+2026-01-21 12:32:03,016 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.RetrievePulledMessage - Start processing
+2026-01-21 12:32:03,017 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.RetrievePulledMessage - End processing
+2026-01-21 12:32:03,018 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.StartProcessingUsrMsg - Start processing
+2026-01-21 12:32:03,018 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.StartProcessingUsrMsg - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,018 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.StartProcessingUsrMsg - End processing
+2026-01-21 12:32:03,018 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.EnsureSigning - Start processing
+2026-01-21 12:32:03,018 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.EnsureSigning - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,018 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.EnsureSigning - End processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DuplicateCheck - Start processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DuplicateCheck - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DuplicateCheck - End processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CustomValidation - Start processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CustomValidation - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CustomValidation - End processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverUserMessage - Start processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverUserMessage - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverUserMessage - End processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Start processing
+2026-01-21 12:32:03,019 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Check for received receipts in message.
+2026-01-21 12:32:03,019 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Message contains 1 Receipts signals, start processing
+2026-01-21 12:32:03,047 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Start processing Receipt [msgId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2] for referenced message with msgId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2
+2026-01-21 12:32:03,050 (hb2b-core-5)[INFO ] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Receipt received for User Message [msgId= acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2] => successfully delivered
+2026-01-21 12:32:03,082 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Mark Receipt as ready for delivery to business application
+2026-01-21 12:32:03,119 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Done processing Receipt
+2026-01-21 12:32:03,119 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - All Receipts in message processed
+2026-01-21 12:32:03,119 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - End processing
+2026-01-21 12:32:03,120 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - Start processing
+2026-01-21 12:32:03,120 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - Hand over Receipt (msgId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2) to Delivery Manager
+2026-01-21 12:32:03,121 (hb2b-core-5)[TRACE] org.holodeckb2b.core.DeliveryManager - Delivery requested for Receipt (msgId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2)
+2026-01-21 12:32:03,148 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.DeliveryManager - Using provided spec to create delivery method
+2026-01-21 12:32:03,148 (hb2b-core-5)[TRACE] org.holodeckb2b.core.DeliveryManager - Create Delivery Method (org.holodeckb2b.backend.file.NotifyAndDeliverOperation)
+2026-01-21 12:32:03,148 (hb2b-core-5)[TRACE] org.holodeckb2b.core.DeliveryManager - Initialise Delivery Method
+2026-01-21 12:32:03,150 (hb2b-core-5)[INFO ] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Initialised file delivery method using ebms format to /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/data/msg_in
+2026-01-21 12:32:03,150 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.DeliveryManager - Created Delivery Method org.holodeckb2b.backend.file.NotifyAndDeliverOperation
+2026-01-21 12:32:03,150 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.DeliveryManager - Delivering message unit (msgId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2) with delivery method: org.holodeckb2b.backend.file.NotifyAndDeliverOperation
+2026-01-21 12:32:03,151 (hb2b-core-5)[TRACE] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Add receipt meta data to XML
+2026-01-21 12:32:03,163 (hb2b-core-5)[TRACE] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Added signal meta data to XML, write to file
+2026-01-21 12:32:03,192 (hb2b-core-5)[DEBUG] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Signal message with msgID=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2 successfully delivered
+2026-01-21 12:32:03,193 (hb2b-core-5)[INFO ] org.holodeckb2b.core.DeliveryManager - Successfully delivered Receipt (msgId=799bf01b-8341-498d-8fb1-32bf5db628c9@192.168.100.2)
+2026-01-21 12:32:03,211 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - Processed all Receipt signals in message
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - End processing
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessErrors - Start processing
+2026-01-21 12:32:03,211 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessErrors - Check for received errors in message.
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessErrors - End processing
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverErrors - Start processing
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverErrors - End processing
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CreateReceipt - Start processing
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CreateReceipt - Check if MessageContext contains a User Message
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CreateReceipt - End processing
+2026-01-21 12:32:03,211 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - Start processing
+2026-01-21 12:32:03,212 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - Check if errors were generated
+2026-01-21 12:32:03,212 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - No errors were generated during this in flow
+2026-01-21 12:32:03,212 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - End processing
+2026-01-21 12:32:03,212 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - Start processing
+2026-01-21 12:32:03,212 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - Check if error signals were generated
+2026-01-21 12:32:03,212 (hb2b-core-5)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - No error signals were generated
+2026-01-21 12:32:03,212 (hb2b-core-5)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - End processing
+2026-01-21 12:32:03,214 (hb2b-core-5)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Releasing connection used for request
+2026-01-21 12:32:03,214 (hb2b-core-5)[TRACE] org.holodeckb2b.core.axis2.RequestImpl - Cleanup response and release connection
+2026-01-21 12:32:03,216 (hb2b-core-5)[DEBUG] org.holodeckb2b.core.axis2.Axis2Sender - Finished send process for User Message [msgId=acb8fa91-2f68-41a9-a245-936eebcddd97@192.168.100.2]
+2026-01-21 12:32:49,215 (hb2b-core-2)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Start submission of new User Message
+2026-01-21 12:32:49,217 (hb2b-core-2)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Get the P-Mode for the message
+2026-01-21 12:32:49,218 (hb2b-core-2)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Check for completeness: combined with P-Mode all info must be known
+2026-01-21 12:32:49,219 (hb2b-core-2)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Checking payload references
+2026-01-21 12:32:49,220 (hb2b-core-2)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Add message to database
+2026-01-21 12:32:49,220 (hb2b-core-2)[TRACE] org.holodeckb2b.core.storage.StorageManager - Store outgoing User Message with MessageId=null
+2026-01-21 12:32:49,293 (hb2b-core-2)[TRACE] org.holodeckb2b.core.storage.StorageManager - Check if payload data is already saved
+2026-01-21 12:32:49,293 (hb2b-core-2)[TRACE] org.holodeckb2b.core.storage.StorageManager - Store content of payload (URI=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8-1137147181@192.168.100.2)
+2026-01-21 12:32:49,295 (hb2b-core-2)[DEBUG] org.holodeckb2b.core.storage.StorageManager - Saved content of payload (URI=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8-1137147181@192.168.100.2)
+2026-01-21 12:32:49,295 (hb2b-core-2)[DEBUG] org.holodeckb2b.core.storage.StorageManager - Stored new User Message with MessageId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2
+2026-01-21 12:32:49,295 (hb2b-core-2)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - Validate submitted message if specified
+2026-01-21 12:32:49,295 (hb2b-core-2)[TRACE] org.holodeckb2b.core.submission.MessageSubmitter - No custom validation specified for submitted message
+2026-01-21 12:32:49,295 (hb2b-core-2)[DEBUG] org.holodeckb2b.core.submission.MessageSubmitter - Message is to be pushed to receiver, change ProcessingState to trigger push
+2026-01-21 12:32:49,315 (hb2b-core-2)[INFO ] org.holodeckb2b.core.submission.MessageSubmitter - User Message succesfully submitted, messageId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2
+2026-01-21 12:32:49,317 (hb2b-core-2)[INFO ] org.holodeckb2b.backend.file.SubmitOperation - User message from ex-mmd-push.mmd succesfully submitted to Holodeck B2B
+2026-01-21 12:32:53,386 (hb2b-core-4)[TRACE] org.holodeckb2b.core.axis2.Axis2Sender - Starting send operation for User Message (msgId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2)
+2026-01-21 12:32:53,386 (hb2b-core-4)[TRACE] org.holodeckb2b.core.axis2.Axis2Sender - Check PMode.MEPBinding which Service should be used
+2026-01-21 12:32:53,387 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.Axis2Sender - Using as4 Service to send User Message [msgId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2]
+2026-01-21 12:32:53,391 (hb2b-core-4)[TRACE] org.holodeckb2b.core.axis2.Axis2Sender - Create an empty IMessageProcessingContext for message with current configuration
+2026-01-21 12:32:53,391 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.Axis2Sender - Start send process for User Message [msgId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2]
+2026-01-21 12:32:53,392 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_OUT_FLOW.CatchFaults - Start processing
+2026-01-21 12:32:53,392 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_OUT_FLOW.CatchFaults - End processing
+2026-01-21 12:32:53,393 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Start processing
+2026-01-21 12:32:53,393 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Check for SOAP version
+2026-01-21 12:32:53,393 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Use P-Mode of primary message unit to get SOAP version
+2026-01-21 12:32:53,393 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Create SOAP 1.2 envelope
+2026-01-21 12:32:53,394 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Added SOAP envelope to message context
+2026-01-21 12:32:53,394 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - Add empty eb3:Messaging element
+2026-01-21 12:32:53,394 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSOAPEnvelope - End processing
+2026-01-21 12:32:53,395 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Start processing
+2026-01-21 12:32:53,395 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Check if MessageContext contains a User Message
+2026-01-21 12:32:53,395 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - All meta-data of User Message available, check for payloads to include
+2026-01-21 12:32:53,395 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - User message contains 1 payload(s)
+2026-01-21 12:32:53,395 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Payload mime type is image/jpeg
+2026-01-21 12:32:53,395 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Adding payload to message as attachment with Content-id = f9947c76-4f16-4f1a-a0ba-504bfe77ebc8-1137147181@192.168.100.2
+2026-01-21 12:32:53,395 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Payload added to message
+2026-01-21 12:32:53,395 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - Payloads successfully added to User Message [msgId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2]
+2026-01-21 12:32:53,395 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AddPayloads - End processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - Start processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - Check if MessageContext contains a User Message
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - Check P-Mode configuration if AS4 compression must be used
+2026-01-21 12:32:53,396 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - AS4 Compression feature is not used
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.AS4Compression - End processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Start processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Check if MessageContext contains a User Message
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Get the eb:Messaging header from the message
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - Add eb:UserMessage element to the existing eb:Messaging header
+2026-01-21 12:32:53,396 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - eb:UserMessage element for User Message [msgId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2] succesfully added to header
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageUserMessage - End processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageErrorSignals - Start processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageErrorSignals - End processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageReceipt - Start processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackageReceipt - End processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackagePullRequest - Start processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.PackagePullRequest - End processing
+2026-01-21 12:32:53,396 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureMultiHop - Start processing
+2026-01-21 12:32:53,397 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureMultiHop - Primary message is a non multi-hop UserMessage
+2026-01-21 12:32:53,397 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureMultiHop - End processing
+2026-01-21 12:32:53,397 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Start processing
+2026-01-21 12:32:53,397 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Get the primary message unit for this message
+2026-01-21 12:32:53,397 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Using P-Mode [ex-pm-2way-push-init] of primary message unit [f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2] to create security headers
+2026-01-21 12:32:53,397 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Prepared security configuration based on P-Mode [ex-pm-2way-push-init] of the primary message unit [f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2]
+2026-01-21 12:32:53,397 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Get security header creator from security provider
+2026-01-21 12:32:53,397 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Create the security headers in the message
+2026-01-21 12:32:53,397 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Converting envelope to DOM structure for processing
+2026-01-21 12:32:53,415 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Set up security engine configuration
+2026-01-21 12:32:53,416 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Setup configuration for default header
+2026-01-21 12:32:53,417 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - The message must be signed, set up signature configuration
+2026-01-21 12:32:53,417 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Add the default WSS header
+2026-01-21 12:32:53,417 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Configure WSS4J processing environment
+2026-01-21 12:32:53,418 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Performing Action: SIGN
+2026-01-21 12:32:53,470 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Added the default WSS header, prepare result info for Core
+2026-01-21 12:32:53,475 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderCreator - Security header(s) successfully added
+2026-01-21 12:32:53,480 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - Security header creation finished, handle results
+2026-01-21 12:32:53,481 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CreateSecurityHeaders - End processing
+2026-01-21 12:32:53,481 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - Start processing
+2026-01-21 12:32:53,481 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - Destination URL=http://localhost:9090/holodeckb2b/as4
+2026-01-21 12:32:53,481 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - HTTP configuration done
+2026-01-21 12:32:53,481 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.ConfigureHTTP - End processing
+2026-01-21 12:32:53,481 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - Start processing
+2026-01-21 12:32:53,502 (hb2b-core-4)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - User Message with msg-id [f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2] is being sent
+2026-01-21 12:32:53,502 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - End processing
+2026-01-21 12:32:53,502 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.SOAPLog - Start processing
+2026-01-21 12:32:53,508 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.SOAPLog - End processing
+2026-01-21 12:32:53,510 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Get P-Mode Leg for primary MU (msgID=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2)
+2026-01-21 12:32:53,510 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Disable HTTP compression using gzip Content-Encoding
+2026-01-21 12:32:53,510 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Disable chunked transfer-encoding
+2026-01-21 12:32:53,510 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.HTTPTransportSender - Enable SwA as message does contain attachments
+2026-01-21 12:32:53,516 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.HTTPSender - Setup request context for connection to http://localhost:9090/holodeckb2b/as4
+2026-01-21 12:32:53,516 (hb2b-core-4)[TRACE] org.holodeckb2b.core.axis2.HTTPSender - Check if a message unit is being sent
+2026-01-21 12:32:53,957 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - Check result of sent operation
+2026-01-21 12:32:53,957 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - The sent operation was successful
+2026-01-21 12:32:53,957 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - User Message is sent, check P-Mode if Receipt is expected
+2026-01-21 12:32:53,977 (hb2b-core-4)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_OUT_FLOW.CheckSentResult - Processing state for message unit [f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2] changed to AWAITING_RECEIPT
+2026-01-21 12:32:53,982 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CatchFaults - Start processing
+2026-01-21 12:32:53,983 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CatchFaults - End processing
+2026-01-21 12:32:53,983 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SOAPLog - Start processing
+2026-01-21 12:32:53,988 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SOAPLog - End processing
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadUserMessage - Start processing
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadUserMessage - Check for UserMessage element
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadUserMessage - End processing
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadPullRequest - Start processing
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadPullRequest - Check for PullRequest element to determine if message contains pull request
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadPullRequest - End processing
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Start processing
+2026-01-21 12:32:53,989 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Check for Receipt elements to determine if message contains one or more receipts
+2026-01-21 12:32:53,989 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Receipt(s) found, read information from message
+2026-01-21 12:32:53,994 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Store Receipt in database
+2026-01-21 12:32:53,994 (hb2b-core-4)[TRACE] org.holodeckb2b.core.storage.StorageManager - Store received Receipt with MessageId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2
+2026-01-21 12:32:54,008 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.storage.StorageManager - Stored received Receipt with MessageId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2
+2026-01-21 12:32:54,008 (hb2b-core-4)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - Receipt [msgId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2] received for message with id:f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2
+2026-01-21 12:32:54,008 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadReceipts - End processing
+2026-01-21 12:32:54,010 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadErrors - Start processing
+2026-01-21 12:32:54,010 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadErrors - Check for Error elements to determine if message contains one or more errors
+2026-01-21 12:32:54,010 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ReadErrors - End processing
+2026-01-21 12:32:54,010 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckForMultiHop - Start processing
+2026-01-21 12:32:54,010 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckForMultiHop - End processing
+2026-01-21 12:32:54,010 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - Start processing
+2026-01-21 12:32:54,010 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - Message contains 1 Receipt Signals, finding P-Modes
+2026-01-21 12:32:54,021 (hb2b-core-4)[INFO ] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - Found P-Mode [ex-pm-2way-push-init] for message [ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2]
+2026-01-21 12:32:54,029 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.FindPModes - End processing
+2026-01-21 12:32:54,029 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - Start processing
+2026-01-21 12:32:54,029 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - Validate Receipt header meta-data using basic validation
+2026-01-21 12:32:54,030 (hb2b-core-4)[TRACE] org.holodeckb2b.core.validation.DefaultValidationExecutor - Creating validator [IReceipt-lax]
+2026-01-21 12:32:54,030 (hb2b-core-4)[TRACE] org.holodeckb2b.core.validation.DefaultValidationExecutor - Initialize the factory
+2026-01-21 12:32:54,030 (hb2b-core-4)[TRACE] org.holodeckb2b.core.validation.DefaultValidationExecutor - And create a validator
+2026-01-21 12:32:54,030 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.validation.DefaultValidationExecutor - Validating the message using validator IReceipt-lax
+2026-01-21 12:32:54,030 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.validation.DefaultValidationExecutor - Messagge successfully validated by [IReceipt-lax]
+2026-01-21 12:32:54,030 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.validation.DefaultValidationExecutor - Successfully validated message unit [ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2]
+2026-01-21 12:32:54,030 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - Header of Receipt [ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2] successfully validated
+2026-01-21 12:32:54,031 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.HeaderValidation - End processing
+2026-01-21 12:32:54,031 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Start processing
+2026-01-21 12:32:54,031 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Get P-Mode of primary message unit for settings
+2026-01-21 12:32:54,031 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - PMode to use for security processing : ex-pm-2way-push-init
+2026-01-21 12:32:54,031 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Prepared security configuration based on P-Mode [ex-pm-2way-push-init] of the primary message unit [ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2]
+2026-01-21 12:32:54,031 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Get security header processor from security provider
+2026-01-21 12:32:54,031 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Process the available security headers in the message
+2026-01-21 12:32:54,031 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Converting envelope to DOM structure for processing
+2026-01-21 12:32:54,035 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Prepare WSS4J context for processing of the security headers
+2026-01-21 12:32:54,035 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Process the default WS-Security header
+2026-01-21 12:32:54,036 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Ignored BinarySecurityToken element in the WS-Security header
+2026-01-21 12:32:54,036 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Performing VERIFY action in DEFAULT WS-Security header
+2026-01-21 12:32:54,037 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SignatureProcessor - Found signature element
+2026-01-21 12:32:54,037 (hb2b-core-4)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Validate trust of single certificate for Subject: CN=partyb.examples.holodeck-b2b.com, OU=Holodeck B2B Support, O=Chasquis, C=NL
+2026-01-21 12:32:54,037 (hb2b-core-4)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Create the set of trust anchors
+2026-01-21 12:32:54,037 (hb2b-core-4)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Include the gateway specific trusted certificates
+2026-01-21 12:32:54,039 (hb2b-core-4)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Calculate cert path to validate (i.e. find first trust anchor)
+2026-01-21 12:32:54,039 (hb2b-core-4)[TRACE] org.holodeckb2b.security.trust.DefaultCertManager - Cert path to check: [CN=partyb.examples.holodeck-b2b.com, OU=Holodeck B2B Support, O=Chasquis, C=NL]
+2026-01-21 12:32:54,042 (hb2b-core-4)[DEBUG] org.holodeckb2b.security.trust.DefaultCertManager - Certificate path is trusted! Validated path = [CN=partyb.examples.holodeck-b2b.com, OU=Holodeck B2B Support, O=Chasquis, C=NL <{trustanchor}< CN=ca.examples.holodeck-b2b.org, OU=Holodeck B2B Support, O=Chasquis, C=NL]
+2026-01-21 12:32:54,042 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SignatureProcessor - Verify XML Signature
+2026-01-21 12:32:54,051 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Completed VERIFY action in DEFAULT WS-Security header
+2026-01-21 12:32:54,052 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Converting WSS4J results of processing the DEFAULT header to Holodeck B2B format
+2026-01-21 12:32:54,052 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Converting signature verification result
+2026-01-21 12:32:54,053 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Succesfully processed the default WS-Security header
+2026-01-21 12:32:54,053 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Process the ebms WS-Security header
+2026-01-21 12:32:54,053 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Message does not contain WS-Security header targeted to EBMS role.
+2026-01-21 12:32:54,053 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Succesfully processed the ebms WS-Security header
+2026-01-21 12:32:54,058 (hb2b-core-4)[DEBUG] org.holodeckb2b.ebms3.security.SecurityHeaderProcessor - Mark security headers as processed
+2026-01-21 12:32:54,058 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Security header processing finished, handle results
+2026-01-21 12:32:54,058 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - Processing of the security headers completed
+2026-01-21 12:32:54,058 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessSecurityHeaders - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckSignatureCompleteness - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckSignatureCompleteness - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CheckSignatureCompleteness - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - Get P-Mode for message unit [ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2] and check if authorization is used
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - Check security configuration for received message
+2026-01-21 12:32:54,059 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - No authorization of message unit [ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2] required
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizeMessage - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AS4DeCompression - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AS4DeCompression - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AS4DeCompression - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SavePayloads - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SavePayloads - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.SavePayloads - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizePullRequest - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.AuthorizePullRequest - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.RetrievePulledMessage - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.RetrievePulledMessage - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.StartProcessingUsrMsg - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.StartProcessingUsrMsg - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.StartProcessingUsrMsg - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.EnsureSigning - Start processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.EnsureSigning - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.EnsureSigning - End processing
+2026-01-21 12:32:54,059 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DuplicateCheck - Start processing
+2026-01-21 12:32:54,060 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DuplicateCheck - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,060 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DuplicateCheck - End processing
+2026-01-21 12:32:54,060 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CustomValidation - Start processing
+2026-01-21 12:32:54,060 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CustomValidation - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,060 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.CustomValidation - End processing
+2026-01-21 12:32:54,061 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverUserMessage - Start processing
+2026-01-21 12:32:54,061 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverUserMessage - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,061 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverUserMessage - End processing
+2026-01-21 12:32:54,061 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Start processing
+2026-01-21 12:32:54,061 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Check for received receipts in message.
+2026-01-21 12:32:54,061 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Message contains 1 Receipts signals, start processing
+2026-01-21 12:32:54,069 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Start processing Receipt [msgId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2] for referenced message with msgId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2
+2026-01-21 12:32:54,070 (hb2b-core-4)[INFO ] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Receipt received for User Message [msgId= f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2] => successfully delivered
+2026-01-21 12:32:54,086 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Mark Receipt as ready for delivery to business application
+2026-01-21 12:32:54,094 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - Done processing Receipt
+2026-01-21 12:32:54,094 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - All Receipts in message processed
+2026-01-21 12:32:54,094 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessReceipts - End processing
+2026-01-21 12:32:54,094 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - Start processing
+2026-01-21 12:32:54,094 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - Hand over Receipt (msgId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2) to Delivery Manager
+2026-01-21 12:32:54,094 (hb2b-core-4)[TRACE] org.holodeckb2b.core.DeliveryManager - Delivery requested for Receipt (msgId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2)
+2026-01-21 12:32:54,101 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.DeliveryManager - Using provided spec to create delivery method
+2026-01-21 12:32:54,101 (hb2b-core-4)[TRACE] org.holodeckb2b.core.DeliveryManager - Create Delivery Method (org.holodeckb2b.backend.file.NotifyAndDeliverOperation)
+2026-01-21 12:32:54,101 (hb2b-core-4)[TRACE] org.holodeckb2b.core.DeliveryManager - Initialise Delivery Method
+2026-01-21 12:32:54,102 (hb2b-core-4)[INFO ] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Initialised file delivery method using ebms format to /Users/patrykwozniak/Downloads/holodeck/holodeck-pdp/data/msg_in
+2026-01-21 12:32:54,102 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.DeliveryManager - Created Delivery Method org.holodeckb2b.backend.file.NotifyAndDeliverOperation
+2026-01-21 12:32:54,102 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.DeliveryManager - Delivering message unit (msgId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2) with delivery method: org.holodeckb2b.backend.file.NotifyAndDeliverOperation
+2026-01-21 12:32:54,102 (hb2b-core-4)[TRACE] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Add receipt meta data to XML
+2026-01-21 12:32:54,103 (hb2b-core-4)[TRACE] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Added signal meta data to XML, write to file
+2026-01-21 12:32:54,108 (hb2b-core-4)[DEBUG] org.holodeckb2b.backend.file.NotifyAndDeliverOperation - Signal message with msgID=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2 successfully delivered
+2026-01-21 12:32:54,108 (hb2b-core-4)[INFO ] org.holodeckb2b.core.DeliveryManager - Successfully delivered Receipt (msgId=ea2a60ac-eaf8-41a4-b791-2c63a9af2cb2@192.168.100.2)
+2026-01-21 12:32:54,121 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - Processed all Receipt signals in message
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverReceipts - End processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessErrors - Start processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessErrors - Check for received errors in message.
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.ProcessErrors - End processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverErrors - Start processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.core.REQUEST_IN_FLOW.DeliverErrors - End processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CreateReceipt - Start processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CreateReceipt - Check if MessageContext contains a User Message
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.CreateReceipt - End processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - Start processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - Check if errors were generated
+2026-01-21 12:32:54,122 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - No errors were generated during this in flow
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.ProcessGeneratedErrors - End processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - Start processing
+2026-01-21 12:32:54,122 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - Check if error signals were generated
+2026-01-21 12:32:54,122 (hb2b-core-4)[DEBUG] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - No error signals were generated
+2026-01-21 12:32:54,122 (hb2b-core-4)[TRACE] org.holodeckb2b.msgproc.AS4.REQUEST_IN_FLOW.DetermineErrorReporting - End processing
+2026-01-21 12:32:54,123 (hb2b-core-4)[TRACE] org.holodeckb2b.core.axis2.HTTPTransportSender - Releasing connection used for request
+2026-01-21 12:32:54,123 (hb2b-core-4)[TRACE] org.holodeckb2b.core.axis2.RequestImpl - Cleanup response and release connection
+2026-01-21 12:32:54,123 (hb2b-core-4)[DEBUG] org.holodeckb2b.core.axis2.Axis2Sender - Finished send process for User Message [msgId=f9947c76-4f16-4f1a-a0ba-504bfe77ebc8@192.168.100.2]

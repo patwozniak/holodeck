@@ -1,0 +1,14 @@
+----------------------------------------------------------------
+Wed Jan 21 12:28:31 CET 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.12.1.1 - (1704137): instance a816c00e-019b-e050-34b5-00000e6fffe8 
+on database directory /Users/patrykwozniak/Downloads/holodeck/holodeck-ppf/db/coreDB with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@5c29bfd 
+Loaded from file:/Users/patrykwozniak/Downloads/holodeck/holodeck-ppf/lib/derby-10.12.1.1.jar
+java.vendor=Homebrew
+java.runtime.version=11.0.29+0
+user.dir=/Users/patrykwozniak/Downloads/holodeck/holodeck-ppf
+os.name=Mac OS X
+os.arch=x86_64
+os.version=26.0
+derby.system.home=null
+derby.stream.error.file=/Users/patrykwozniak/Downloads/holodeck/holodeck-ppf/logs/derby.log
+Database Class Loader started - derby.database.classpath=''
