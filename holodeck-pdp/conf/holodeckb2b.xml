@@ -59,7 +59,7 @@
     <!-- ================================================= -->
     <transportReceiver name="http"
         class="org.holodeckb2b.core.axis2.HTTPListener">
-        <parameter name="port">8080</parameter>
+        <parameter name="port">8081</parameter>
         <!-- Here is the complete list of supported parameters (see example settings further below):
             port: the port to listen on (default 6060)
             requestTimeout:  value in millis of time that requests can wait for data                                (default 20000)
@@ -235,4 +235,3 @@
         <phase name="MessageOut"/>
     </phaseOrder>
 </holodeckb2b-config>
-
